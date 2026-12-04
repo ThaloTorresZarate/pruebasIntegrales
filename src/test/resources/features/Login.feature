@@ -1,6 +1,6 @@
 Feature: Login
   Background: Precondicion
-    Given Se navega a la pagina de Login
+    Given Se navega a la pagina de login de AcmeBank
 
   Scenario: Escenario 1 - Login exitoso
     When Se completa el formulario con el username "admin" y el password "12345"
